@@ -1,41 +1,22 @@
-/**
- * AGRO SUSTENTÁVEL - Scripts de Interatividade
- */
+// Array com dados reais do Agronegócio no Paraná
+const fatosAgro = [
+    "O Paraná é o maior produtor de carne de frango do Brasil, exportando para mais de 150 países.",
+    "Cascavel, no oeste do estado, sedia o Show Rural Coopavel, uma das maiores feiras de tecnologia agrícola do mundo.",
+    "O porto de Paranaguá é o principal canal de escoamento da safra de grãos do estado e do Centro-Oeste.",
+    "O Paraná responde por cerca de 15% a 20% de toda a produção de grãos do país, mesmo ocupando apenas 2,3% do território nacional.",
+    "A região de Toledo é um dos maiores polos de piscicultura e suinocultura do Brasil."
+];
 
-document.addEventListener("DOMContentLoaded", () => {
-    
-    // 1. Efeito de Revelação ao rolar a página (Scroll Reveal)
-    // Utiliza a API IntersectionObserver para melhor performance do navegador.
-    const observerOptions = {
-        root: null, // utiliza a viewport do navegador
-        threshold: 0.15 // o gatilho dispara quando 15% do elemento está visível
-    };
+// Elementos da Seção Interativa
+const btnFato = document.getElementById('btn-fato');
+const textoFato = document.getElementById('texto-fato');
 
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('show-element');
-                // Opcional: desativar a observação após revelar o elemento
-                observer.unobserve(entry.target);
-            }
-        });
-    }, observerOptions);
-
-    // Seleciona e observa todos os elementos que devem surgir com animação
-    const hiddenElements = document.querySelectorAll('.hidden-element');
-    hiddenElements.forEach((element) => observer.observe(element));
-
-
-    // 2. Destaque Visual Ativo no Menu de Navegação
-    const menuLinks = document.querySelectorAll('nav a');
-    
-    menuLinks.forEach(link => {
-        link.addEventListener('click', () => {
-            // Limpa o destaque de todos os links do menu
-            menuLinks.forEach(l => l.style.color = '#fff');
-            // Aplica a cor verde de destaque apenas no link que foi clicado
-            link.style.color = '#52b788';
-        });
-    });
-
+// Evento de clique para mudar o fato exibido
+btnFato.addEventListener('click', () => {
+    // Sorteia um índice do array
+    const indiceAleatorio = Math.floor(Math.random() * fatosAgro.length);
+    // Atualiza o texto na tela
+    textoFato.textContent = fatosAgro[indiceAleatorio];
 });
+
+// Evento de envio do formul
