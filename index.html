@@ -3,72 +3,83 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Agro Forte, Futuro Sustentável</title>
+    <title>Agro Paraná - A Força da Nossa Terra</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <header>
-        <div class="logo">Agro<span>Sustentável</span></div>
-        <nav>
-            <a href="#inicio">Início</a>
-            <a href="#pilares">Pilares</a>
-            <a href="#equilibrio">O Equilíbrio</a>
-            <a href="#contato">Contato</a>
-        </nav>
+        <div class="container">
+            <div class="logo">Agro<span>PR</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#destaques">Destaques</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <section class="hero" id="inicio">
-        <h1>Agro Forte, Futuro Sustentável</h1>
-        <p>Unindo a força da produção agrícola com a preservação do meio ambiente através da tecnologia e inovação.</p>
-        <a href="#pilares" class="btn">Conheça Nossos Pilares</a>
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>O Coração Agrícola do Brasil</h1>
+            <p>Descubra como o Paraná se tornou referência global em produtividade, tecnologia e cooperativismo sustentável.</p>
+            <a href="#destaques" class="btn">Ver Indicadores</a>
+        </div>
     </section>
 
-    <section class="container" id="pilares">
-        <h2 class="section-title">Como construímos esse futuro?</h2>
-        <div class="grid">
-            <div class="card">
-                <h3>Tecnologia de Precisão</h3>
-                <p>Uso de drones, sensores e inteligência artificial para otimizar o uso de água, fertilizantes e defensivos, reduzindo o impacto ambiental ao mínimo necessário.</p>
-            </div>
-            <div class="card">
-                <h3>Conservação do Solo</h3>
-                <p>Práticas como o plantio direto, rotação de culturas e integração lavoura-pecuária-floresta (ILPF) que regeneram a terra enquanto produzem.</p>
-            </div>
-            <div class="card">
-                <h3>Energia Limpa</h3>
-                <p>Transformação de resíduos orgânicos em biomassa e a forte adoção da energia solar para mover as operações do campo de forma autossustentável.</p>
+    <section id="destaques" class="cards-section">
+        <div class="container">
+            <h2>Grandes Números do Agro Paranaense</h2>
+            <div class="cards-grid">
+                
+                <div class="card">
+                    <h3>Grãos & Produtividade</h3>
+                    <p>O Paraná é um dos maiores produtores de <strong>soja e milho</strong> do país, batendo recordes de safra ano após ano com tecnologia de ponta.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Cooperativismo</h3>
+                    <p>O modelo de cooperativas do estado é referência internacional, unindo pequenos e grandes produtores para fortalecer a economia local.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Sustentabilidade</h3>
+                    <p>Uso de técnicas como o plantio direto e manejo integrado de pragas garantem a preservação do solo e dos recursos hídricos.</p>
+                </div>
+
             </div>
         </div>
     </section>
 
-    <section class="highlight" id="equilibrio">
-        <div class="split">
-            <div class="split-text">
-                <h2>Alimentar o mundo protegendo o planeta</h2>
-                <p>O grande desafio do século XXI não é apenas produzir mais, mas produzir melhor. O agro forte entende que a terra é seu maior ativo. Proteger as florestas, conservar as nascentes e reduzir a pegada de carbono não são barreiras para o crescimento, mas sim as garantias de que haverá futuro para a próxima colheita.</p>
-            </div>
-            <div class="split-image">
-                <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad451?auto=format&fit=crop&w=600&q=80" alt="Plantação sustentável moderna">
+    <section id="sobre" class="about-section">
+        <div class="container">
+            <h2>Tecnologia no Campo</h2>
+            <p>O agronegócio paranaense não para de evoluir. Clique no botão abaixo para ver um fato rápido sobre a nossa produção.</p>
+            <button id="btn-fato" class="btn-alt">Ver Fato Rápido</button>
+            <div id="fato-box" class="fato-oculto">
+                <p id="texto-fato">Clique no botão para descobrir!</p>
             </div>
         </div>
     </section>
 
-    <section class="container" id="contato">
-        <div style="text-align: center; max-width: 500px; margin: 0 auto;">
-            <h2 class="section-title" style="margin-bottom: 1rem;">Receba Novidades</h2>
-            <p style="margin-bottom: 1.5rem; color: #666;">Inscreva-se para acompanhar as inovações do agro sustentável.</p>
-            <form id="newsletterForm" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
-                <input type="email" id="emailInput" placeholder="Seu melhor e-mail" required style="flex: 1; padding: 0.8rem; border: 1px solid #ccc; border-radius: 5px; min-width: 200px;">
-                <button type="submit" class="btn" style="border: none; cursor: pointer;">Cadastrar</button>
+    <section id="contato" class="contact-section">
+        <div class="container">
+            <h2>Fale Conosco</h2>
+            <p>Quer saber mais sobre dados, parcerias ou eventos do setor? Envie uma mensagem.</p>
+            <form id="form-contato">
+                <input type="text" id="nome" placeholder="Seu Nome" required>
+                <input type="email" id="email" placeholder="Seu E-mail" required>
+                <textarea id="mensagem" placeholder="Sua Mensagem" rows="5" required></textarea>
+                <button type="submit" class="btn">Enviar Mensagem</button>
             </form>
-            <div id="formFeedback" style="margin-top: 1rem; font-weight: bold; display: none;"></div>
         </div>
     </section>
 
     <footer>
-        <p>&copy; 2026 AgroSustentável. Todos os direitos reservados.</p>
-        <p>Alinhados com os Objetivos de Desenvolvimento Sustentável.</p>
+        <p>&copy; 2026 AgroPR. Desenvolvido para celebrar a força do campo.</p>
     </footer>
 
     <script src="script.js"></script>
